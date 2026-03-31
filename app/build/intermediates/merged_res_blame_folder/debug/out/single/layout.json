@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.sharewave.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/dialog_input.xml",
+        "source": "com.sharewave.app-main-44:/layout/dialog_input.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/dialog_manual_join.xml",
+        "source": "com.sharewave.app-main-44:/layout/dialog_manual_join.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/activity_room.xml",
+        "source": "com.sharewave.app-main-44:/layout/activity_room.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/activity_splash.xml",
+        "source": "com.sharewave.app-main-44:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/dialog_qr_code.xml",
+        "source": "com.sharewave.app-main-44:/layout/dialog_qr_code.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/item_how_step.xml",
+        "source": "com.sharewave.app-main-44:/layout/item_how_step.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/activity_file_transfer.xml",
+        "source": "com.sharewave.app-main-44:/layout/activity_file_transfer.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/item_peer.xml",
+        "source": "com.sharewave.app-main-44:/layout/item_peer.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/custom_barcode_scanner.xml",
+        "source": "com.sharewave.app-main-44:/layout/custom_barcode_scanner.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/item_transfer.xml",
+        "source": "com.sharewave.app-main-44:/layout/item_transfer.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/activity_qr_scan.xml",
+        "source": "com.sharewave.app-main-44:/layout/activity_qr_scan.xml"
+    },
+    {
+        "merged": "com.sharewave.app-mergeDebugResources-41:/layout/activity_file_preview.xml",
+        "source": "com.sharewave.app-main-44:/layout/activity_file_preview.xml"
+    }
+]

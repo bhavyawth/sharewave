@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Background circle -->
+    <path
+        android:pathData="M48,48m-44,0a44,44 0,1 1,88 0a44,44 0,1 1,-88 0"
+        android:fillColor="#6C63FF" />
+
+    <!-- Wave lines -->
+    <path
+        android:pathData="M20,48 Q30,32 40,48 Q50,64 60,48 Q70,32 80,48"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Upload arrow -->
+    <path
+        android:pathData="M48,28 L48,18 M48,18 L42,24 M48,18 L54,24"
+        android:strokeColor="#00BFA5"
+        android:strokeWidth="3.5"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

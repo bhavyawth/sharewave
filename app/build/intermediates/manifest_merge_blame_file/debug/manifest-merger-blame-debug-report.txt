@@ -1,0 +1,301 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sharewave.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+8-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml
+10
+11    <!-- Network Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:6:5-67
+12-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:7:5-76
+13-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+14-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:8:5-76
+14-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:8:22-73
+15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+15-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:9:5-79
+15-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:9:22-76
+16    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+16-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:10:5-79
+16-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:10:22-76
+17
+18    <!-- Storage Permissions -->
+19    <uses-permission
+19-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:13:5-14:38
+20        android:name="android.permission.READ_EXTERNAL_STORAGE"
+20-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:13:22-77
+21        android:maxSdkVersion="32" />
+21-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:14:9-35
+22    <uses-permission
+22-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:15:5-17:40
+23        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+23-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:15:22-78
+24        android:maxSdkVersion="29" />
+24-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:16:9-35
+25    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+25-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:18:5-76
+25-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:18:22-73
+26    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+26-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:19:5-75
+26-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:19:22-72
+27    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+27-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:20:5-75
+27-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:20:22-72
+28
+29    <!-- Camera for QR Scan -->
+30    <uses-permission android:name="android.permission.CAMERA" />
+30-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:23:5-65
+30-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:23:22-62
+31
+32    <uses-feature
+32-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:24:5-85
+33        android:name="android.hardware.camera"
+33-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:24:19-57
+34        android:required="false" />
+34-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:24:58-82
+35
+36    <!-- Nearby / NSD -->
+37    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+37-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:27:5-79
+37-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:27:22-76
+38    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+38-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:28:5-81
+38-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:28:22-78
+39    <uses-permission
+39-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:29:5-31:38
+40        android:name="android.permission.NEARBY_WIFI_DEVICES"
+40-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:29:22-75
+41        android:usesPermissionFlags="neverForLocation" />
+41-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:30:9-55
+42
+43    <!-- Vibration -->
+44    <uses-permission android:name="android.permission.VIBRATE" />
+44-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:34:5-66
+44-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:34:22-63
+45
+46    <permission
+46-->[androidx.core:core:1.9.0] C:\Users\saste\.gradle\caches\transforms-3\83eefa7e5bab4ca43a741ac851d1899a\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+47        android:name="com.sharewave.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+47-->[androidx.core:core:1.9.0] C:\Users\saste\.gradle\caches\transforms-3\83eefa7e5bab4ca43a741ac851d1899a\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+48        android:protectionLevel="signature" />
+48-->[androidx.core:core:1.9.0] C:\Users\saste\.gradle\caches\transforms-3\83eefa7e5bab4ca43a741ac851d1899a\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+49
+50    <uses-permission android:name="com.sharewave.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+50-->[androidx.core:core:1.9.0] C:\Users\saste\.gradle\caches\transforms-3\83eefa7e5bab4ca43a741ac851d1899a\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+50-->[androidx.core:core:1.9.0] C:\Users\saste\.gradle\caches\transforms-3\83eefa7e5bab4ca43a741ac851d1899a\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+51
+52    <uses-feature
+52-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+53        android:name="android.hardware.camera.front"
+53-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+54        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+54-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+55    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+56    <uses-feature
+56-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+57        android:name="android.hardware.camera.autofocus"
+57-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+58        android:required="false" />
+58-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+59    <uses-feature
+59-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+60        android:name="android.hardware.camera.flash"
+60-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+61        android:required="false" />
+61-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+62    <uses-feature
+62-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+63        android:name="android.hardware.screen.landscape"
+63-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+64        android:required="false" />
+64-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+65    <uses-feature
+65-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+66        android:name="android.hardware.wifi"
+66-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+67        android:required="false" />
+67-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+68
+69    <application
+69-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:36:5-89:19
+70        android:name="com.sharewave.app.ShareWaveApplication"
+70-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:37:9-45
+71        android:allowBackup="true"
+71-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:38:9-35
+72        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+72-->[androidx.core:core:1.9.0] C:\Users\saste\.gradle\caches\transforms-3\83eefa7e5bab4ca43a741ac851d1899a\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+73        android:debuggable="true"
+74        android:extractNativeLibs="false"
+75        android:icon="@mipmap/ic_launcher"
+75-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:39:9-43
+76        android:label="@string/app_name"
+76-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:40:9-41
+77        android:roundIcon="@mipmap/ic_launcher_round"
+77-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:41:9-54
+78        android:supportsRtl="true"
+78-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:42:9-35
+79        android:theme="@style/Theme.ShareWave"
+79-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:43:9-47
+80        android:usesCleartextTraffic="true" >
+80-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:44:9-44
+81        <activity
+81-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:47:9-55:20
+82            android:name="com.sharewave.app.activities.SplashActivity"
+82-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:48:13-54
+83            android:exported="true"
+83-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:49:13-36
+84            android:theme="@style/Theme.ShareWave.Splash" >
+84-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:50:13-58
+85            <intent-filter>
+85-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:51:13-54:29
+86                <action android:name="android.intent.action.MAIN" />
+86-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:52:17-69
+86-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:52:25-66
+87
+88                <category android:name="android.intent.category.LAUNCHER" />
+88-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:53:17-77
+88-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:53:27-74
+89            </intent-filter>
+90        </activity>
+91        <activity
+91-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:57:9-60:58
+92            android:name="com.sharewave.app.activities.MainActivity"
+92-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:58:13-52
+93            android:exported="false"
+93-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:59:13-37
+94            android:windowSoftInputMode="adjustResize" />
+94-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:60:13-55
+95        <activity
+95-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:62:9-65:58
+96            android:name="com.sharewave.app.activities.RoomActivity"
+96-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:63:13-52
+97            android:exported="false"
+97-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:64:13-37
+98            android:windowSoftInputMode="adjustResize" />
+98-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:65:13-55
+99        <activity
+99-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:67:9-69:40
+100            android:name="com.sharewave.app.activities.FileTransferActivity"
+100-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:68:13-60
+101            android:exported="false" />
+101-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:69:13-37
+102        <activity
+102-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:71:9-73:40
+103            android:name="com.sharewave.app.activities.QRScanActivity"
+103-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:72:13-54
+104            android:exported="false" />
+104-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:73:13-37
+105        <activity
+105-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:75:9-77:40
+106            android:name="com.sharewave.app.activities.FilePreviewActivity"
+106-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:76:13-59
+107            android:exported="false" />
+107-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:77:13-37
+108
+109        <provider
+110            android:name="androidx.core.content.FileProvider"
+110-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:80:13-62
+111            android:authorities="com.sharewave.app.fileprovider"
+111-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:81:13-64
+112            android:exported="false"
+112-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:82:13-37
+113            android:grantUriPermissions="true" >
+113-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:83:13-47
+114            <meta-data
+114-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:84:13-86:54
+115                android:name="android.support.FILE_PROVIDER_PATHS"
+115-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:85:17-67
+116                android:resource="@xml/file_paths" />
+116-->D:\ShareWave2\ShareWave\app\src\main\AndroidManifest.xml:86:17-51
+117        </provider>
+118        <provider
+118-->[androidx.emoji2:emoji2:1.2.0] C:\Users\saste\.gradle\caches\transforms-3\51264dbc463fdeee2ca544d8ede56de7\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+119            android:name="androidx.startup.InitializationProvider"
+119-->[androidx.emoji2:emoji2:1.2.0] C:\Users\saste\.gradle\caches\transforms-3\51264dbc463fdeee2ca544d8ede56de7\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+120            android:authorities="com.sharewave.app.androidx-startup"
+120-->[androidx.emoji2:emoji2:1.2.0] C:\Users\saste\.gradle\caches\transforms-3\51264dbc463fdeee2ca544d8ede56de7\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+121            android:exported="false" >
+121-->[androidx.emoji2:emoji2:1.2.0] C:\Users\saste\.gradle\caches\transforms-3\51264dbc463fdeee2ca544d8ede56de7\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+122            <meta-data
+122-->[androidx.emoji2:emoji2:1.2.0] C:\Users\saste\.gradle\caches\transforms-3\51264dbc463fdeee2ca544d8ede56de7\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+123                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+123-->[androidx.emoji2:emoji2:1.2.0] C:\Users\saste\.gradle\caches\transforms-3\51264dbc463fdeee2ca544d8ede56de7\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+124                android:value="androidx.startup" />
+124-->[androidx.emoji2:emoji2:1.2.0] C:\Users\saste\.gradle\caches\transforms-3\51264dbc463fdeee2ca544d8ede56de7\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+125            <meta-data
+125-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\saste\.gradle\caches\transforms-3\68fd68e7b08d4d7f8bca8c36c75c4721\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+126                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+126-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\saste\.gradle\caches\transforms-3\68fd68e7b08d4d7f8bca8c36c75c4721\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+127                android:value="androidx.startup" />
+127-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\saste\.gradle\caches\transforms-3\68fd68e7b08d4d7f8bca8c36c75c4721\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+128            <meta-data
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+129                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+130                android:value="androidx.startup" />
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+131        </provider>
+132
+133        <activity
+133-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+134            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+134-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+135            android:clearTaskOnLaunch="true"
+135-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+136            android:screenOrientation="sensorLandscape"
+136-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+137            android:stateNotNeeded="true"
+137-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+138            android:theme="@style/zxing_CaptureTheme"
+138-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+139            android:windowSoftInputMode="stateAlwaysHidden" />
+139-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\saste\.gradle\caches\transforms-3\7bde5c36db711a662e5feec5ac004dba\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+140
+141        <receiver
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+142            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+143            android:directBootAware="false"
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+144            android:enabled="true"
+144-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+145            android:exported="true"
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+146            android:permission="android.permission.DUMP" >
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+147            <intent-filter>
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+148                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+149            </intent-filter>
+150            <intent-filter>
+150-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+151                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+151-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+151-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+152            </intent-filter>
+153            <intent-filter>
+153-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+154                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+154-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+154-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+155            </intent-filter>
+156            <intent-filter>
+156-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+157                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+157-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+157-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\saste\.gradle\caches\transforms-3\5354c49908193cec648575fc967ab6ce\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+158            </intent-filter>
+159        </receiver>
+160    </application>
+161
+162</manifest>
