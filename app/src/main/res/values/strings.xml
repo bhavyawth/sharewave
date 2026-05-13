@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShareWave</string>
+    <string name="create_room">Create Room</string>
+    <string name="join_room">Join Room</string>
+    <string name="leave_room">Leave Room</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="show_qr">Show QR</string>
+    <string name="send_file">Send File</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="open">Open</string>
+    <string name="share">Share</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="connecting">Connecting…</string>
+    <string name="no_peers">Waiting for others to join…</string>
+    <string name="no_transfers">No transfers yet</string>
+</resources>

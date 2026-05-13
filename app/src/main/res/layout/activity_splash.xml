@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <View
+        android:layout_width="360dp"
+        android:layout_height="360dp"
+        android:layout_gravity="center"
+        android:alpha="0.15"
+        android:background="@drawable/bg_glow_circle_faint" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <FrameLayout
+            android:layout_width="88dp"
+            android:layout_height="88dp">
+
+            <View
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:alpha="0.3"
+                android:background="@drawable/bg_glow_circle_faint" />
+
+            <ImageView
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_sharewave_logo"
+                app:tint="@color/neon_violet_bright" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="ShareWave"
+            android:textColor="@color/text_primary"
+            android:textSize="34sp"
+            android:letterSpacing="0.04"
+            android:fontFamily="sans-serif-medium" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Local · Instant · Private"
+            android:textColor="@color/neon_violet_bright"
+            android:textSize="13sp"
+            android:letterSpacing="0.1"
+            android:alpha="0.8" />
+    </LinearLayout>
+</FrameLayout>

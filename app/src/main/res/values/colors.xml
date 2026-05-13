@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core backgrounds - true dark, layered -->
+    <color name="bg_dark">#08080F</color>
+    <color name="bg_surface">#0E0E1A</color>
+    <color name="card_bg">#12121E</color>
+    <color name="card_bg_elevated">#18182A</color>
+    <color name="card_bg_glass">#1E1E30</color>
+    <color name="divider">#1C1C2E</color>
+    <color name="surface_stroke">#2A2A42</color>
+    <color name="surface_stroke_bright">#3A3A5C</color>
+    <color name="surface_soft">#F5F5F5</color>
+    <color name="surface_high">#FFFFFF</color>
+    <!-- Neon accent palette -->
+    <color name="neon_violet">#8B5CF6</color>
+    <color name="neon_violet_bright">#A78BFA</color>
+    <color name="neon_violet_dim">#6D28D9</color>
+    <color name="neon_violet_glow">#2E1B6B</color>
+    <color name="neon_violet_faint">#1A8B5CF6</color>
+    <color name="neon_cyan">#06B6D4</color>
+    <color name="neon_cyan_bright">#22D3EE</color>
+    <color name="neon_cyan_faint">#1A06B6D4</color>
+    <color name="neon_pink">#EC4899</color>
+    <color name="neon_pink_faint">#1AEC4899</color>
+    <color name="neon_green">#10B981</color>
+    <color name="neon_green_faint">#1A10B981</color>
+    <color name="neon_amber">#F59E0B</color>
+    <color name="neon_amber_faint">#1AF59E0B</color>
+    <color name="neon_red">#EF4444</color>
+    <color name="neon_red_faint">#1AEF4444</color>
+
+    <!-- Legacy aliases (keep for backwards compat in existing code) -->
+    <color name="accent_purple">#8B5CF6</color>
+    <color name="accent_purple_40">#668B5CF6</color>
+    <color name="accent_purple_faint">#1A8B5CF6</color>
+    <color name="accent_teal">#06B6D4</color>
+    <color name="accent_teal_faint">#1A06B6D4</color>
+    <color name="accent_blue">#60A5FA</color>
+    <color name="gold">#F59E0B</color>
+    <color name="error_red">#EF4444</color>
+    <color name="status_host">#10B981</color>
+    <color name="status_connected">#60A5FA</color>
+    <color name="status_connecting">#F59E0B</color>
+    <color name="status_disconnected">#EF4444</color>
+
+    <!-- Chip backgrounds -->
+    <color name="chip_host_bg">#1A10B981</color>
+    <color name="chip_connected_bg">#1A60A5FA</color>
+    <color name="chip_warn_bg">#1AF59E0B</color>
+    <color name="chip_error_bg">#1AEF4444</color>
+
+    <!-- Text hierarchy -->
+    <color name="text_primary">#F1F1FF</color>
+    <color name="text_secondary">#8888AA</color>
+    <color name="text_hint">#44445A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="bg_dark_60">#9908080F</color>
+    <color name="bg_dark_80">#CC08080F</color>
+
+    <!-- Legacy Android compat -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+</resources>

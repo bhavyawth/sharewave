@@ -1,0 +1,294 @@
+[
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_edit.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_room_join_btn.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_room_join_btn.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_step_circle.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_step_circle.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_activity_main.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_activity_splash.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_crown.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_crown.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_qr_code.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_qr_code.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_video.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_video.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_avatar_neon.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_avatar_neon.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_teal_circle_faint.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_teal_circle_faint.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_sharewave_logo.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_sharewave_logo.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_item_how_step.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/item_how_step.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_app_surface.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_app_surface.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_check_circle.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_icon_btn.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_icon_btn.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_host_badge.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_host_badge.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_neon_btn_violet.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_neon_btn_violet.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_icon_circle.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_icon_circle.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_primary_box.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_primary_box.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_qr_scan.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_qr_scan.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/font_poppins_semibold.xml.flat",
+        "source": "com.sharewave.app-main-44:/font/poppins_semibold.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_custom_barcode_scanner.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/custom_barcode_scanner.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_activity_qr_scan.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/activity_qr_scan.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_transfer_progress.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_transfer_progress.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_glow_circle_faint.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_glow_circle_faint.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_dialog_qr_code.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/dialog_qr_code.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_file.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_file.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_activity_file_preview.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/activity_file_preview.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_audio.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_audio.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_dialog_manual_join.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/dialog_manual_join.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/font_poppins.xml.flat",
+        "source": "com.sharewave.app-main-44:/font/poppins.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_share.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_neon_card_violet.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_neon_card_violet.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_danger_icon.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_danger_icon.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_item_peer.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/item_peer.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_secondary_box.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_secondary_box.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_edit_badge.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_edit_badge.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_open_in_new.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_open_in_new.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/xml_file_paths.xml.flat",
+        "source": "com.sharewave.app-main-44:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_dialog_input.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/dialog_input.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_neon_card_cyan.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_neon_card_cyan.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/font_poppins_bold.xml.flat",
+        "source": "com.sharewave.app-main-44:/font/poppins_bold.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_activity_room.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/activity_room.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_item_room.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/item_room.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_progress_bar_drawable.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/progress_bar_drawable.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_add_room.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_add_room.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_status_pill.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_status_pill.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_avatar_circle.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_avatar_circle.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_image.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_image.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_white_circle_faint.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_white_circle_faint.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/menu_room_menu.xml.flat",
+        "source": "com.sharewave.app-main-44:/menu/room_menu.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_neon_card.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_neon_card.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_activity_file_transfer.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/activity_file_transfer.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_leave.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_leave.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/layout_item_transfer.xml.flat",
+        "source": "com.sharewave.app-main-44:/layout/item_transfer.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_ic_send_file.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/ic_send_file.xml"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.sharewave.app-main-44:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sharewave.app-merged_res-42:/drawable_bg_room_status.xml.flat",
+        "source": "com.sharewave.app-main-44:/drawable/bg_room_status.xml"
+    }
+]
